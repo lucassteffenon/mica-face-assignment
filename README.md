@@ -1,5 +1,7 @@
 # 3D Face Reconstruction from a Single Image – MICA
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lucassteffenon/mica-face-assignment/blob/main/notebooks/MICA_colab.ipynb)
+
 Practical assignment: run an existing single-image 3D face reconstruction method on my own
 frontal and profile photographs, visualise the output and analyse what the method *observes*
 versus what it *predicts*.
@@ -57,7 +59,7 @@ The notebook downloads all three (FLAME asks for your own credentials).
 ## 3. How to reproduce
 
 1. Open `notebooks/MICA_colab.ipynb` in Google Colab, select **Runtime → T4 GPU**.
-2. Set `REPO_URL` to this repository and run all cells in order:
+2. Run all cells in order (`REPO_URL` already points to this repository):
    1. clone repo + MICA submodule
    2. create Python 3.9 env and install pinned dependencies
    3. download FLAME / MICA / antelopev2
