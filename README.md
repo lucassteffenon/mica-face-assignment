@@ -49,8 +49,8 @@ These files have licences that do not allow redistribution. Obtain them as follo
 | Asset | Where | Put it in |
 |---|---|---|
 | FLAME 2020 model (`generic_model.pkl`) | register at https://flame.is.tue.mpg.de, accept the licence, download *FLAME 2020* | `MICA/data/FLAME2020/` |
-| MICA pretrained weights `mica.tar` | Google Drive link in the MICA README (id `1bYsI_spptzyuFmfLYqYkcJA6GZWZViNt`) | `MICA/data/pretrained/mica.tar` |
-| InsightFace `antelopev2` | Google Drive link in MICA's `install.sh` (id `16PWKI_RjjbE4_kqpElG-YFqe8FpXjads`) | `~/.insightface/models/antelopev2/*.onnx` |
+| MICA pretrained weights `mica.tar` | Google Drive link in the MICA README (id `1bYsI_spptzyuFmfLYqYkcJA6GZWZViNt`). Often blocked by Drive quota for scripted downloads → download in the browser, upload to own Drive `MyDrive/MICA_assets/`, the notebook copies it from there | `MICA/data/pretrained/mica.tar` |
+| InsightFace `antelopev2` | official release https://github.com/deepinsight/insightface/releases/download/v0.7/antelopev2.zip (MICA's `install.sh` uses a Google Drive mirror) | `~/.insightface/models/antelopev2/*.onnx` |
 
 The notebook downloads all three (FLAME asks for your own credentials).
 
