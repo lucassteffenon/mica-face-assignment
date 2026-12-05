@@ -1,0 +1,18 @@
+# personal photographs (submitted to ORTUS, not published)
+photos/
+input/
+
+# third-party assets with restricted licences (see README "External assets")
+MICA/data/FLAME2020/generic_model.pkl
+MICA/data/FLAME2020/*.zip
+MICA/data/pretrained/
+*.tar
+*.zip
+
+# intermediate MICA files (aligned face crops of the author)
+results/arcface_*/
+results/detection/
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
