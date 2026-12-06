@@ -1,0 +1,2 @@
+frontal.jpg: 1737x3088 -> 900x1600  saved photos/prepared/frontal.jpg
+profile.jpg: 1737x3088 -> 900x1600  saved photos/prepared/profile.jpg

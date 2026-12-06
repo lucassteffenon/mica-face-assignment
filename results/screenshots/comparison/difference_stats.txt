@@ -1,0 +1,1 @@
+mean=3.27 median=3.01 p95=5.05 max=7.32 (model mm)

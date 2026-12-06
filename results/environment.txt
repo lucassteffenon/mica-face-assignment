@@ -1,0 +1,12 @@
+Date: Sat Dec  5 03:17:40 PM UTC 2026
+Platform: Google Colab
+Tesla T4, 580.82.07, 15360 MiB
+OS: Ubuntu 24.04.4 LTS
+MICA commit: af22e7a5810d474bc28a1433db533723d6bd2b07
+Python 3.9.23
+torch 1.13.0+cu117 CUDA 11.7
+numpy 1.23.4
+insightface 0.7
+onnxruntime 1.13.1
+opencv 4.7.0
+trimesh 3.16.4

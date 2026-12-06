@@ -29,7 +29,7 @@ def main():
         im = Image.open(f)
         before = im.size
         im = ImageOps.exif_transpose(im).convert("RGB")
-        im.thumbnail((a.max_side, a.max_side), Image.LANCZOS)
+        im.thumbnail((a.max_side, a.max_side), Image.Resampling.LANCZOS)
         out = dst / (f.stem + ".jpg")
         im.save(out, quality=95)
         print(f"{f.name}: {before[0]}x{before[1]} -> {im.size[0]}x{im.size[1]}  saved {out}")
