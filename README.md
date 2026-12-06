@@ -147,7 +147,7 @@ author's face; they are git-ignored.
 
 ### Frontal input (`frontal.jpg`) – successful
 
-![frontal views](results/screenshots/frontal/all_views.png)
+![frontal views](results/screenshots/frontal/all_views_frontal.png)
 
 Individual views: `results/screenshots/frontal/*.png`. Mesh: `results/frontal/frontal/mesh.obj` / `.ply`.
 
@@ -158,7 +158,7 @@ MICA did **not** fail on the profile photo: the face was detected and a mesh was
 is a valid FLAME head but not a trustworthy reconstruction of the photographed person. It is shown here
 as the profile result, not as a confirmation of the frontal one.
 
-![profile views](results/screenshots/profile/all_views.png)
+![profile views](results/screenshots/profile/all_views_profile.png)
 
 ### Frontal vs profile result
 
@@ -221,6 +221,22 @@ similarity of only 0.65, and the mesh is wider and shorter. Interestingly, nose 
 features a profile shows best – are almost identical in both results (differences ≤ 1.2 mm). This does
 not mean they are correct: it shows that MICA does not use the visible side contour of the profile photo
 as geometric evidence; it again predicts them from the identity embedding.
+
+**Why the two results differ.** Comparison with FLAME's average head (all shape coefficients = 0):
+
+| measurement (model mm) | frontal.jpg | profile.jpg | average head | real face (ruler) |
+|---|---:|---:|---:|---:|
+| outer eye corner distance | 88.1 | 92.9 | 91.5 | 95 ± 3 |
+| lower jaw width | 118.2 | 125.7 | 117.6 | – |
+| nose length | 55.0 | 52.1 | 50.1 | 63 ± 3 |
+| face height, nasion–chin | 125.0 | 119.4 | 117.5 | 130 ± 3 |
+
+- **Profile result ≈ average face.** It is closer to the average head (2.2 mm vs 3.7 mm mean vertex
+  distance). The profile crop gave the network little identity information, so it predicted a generic face.
+- **Frontal result moves towards the real face,** but only partly: nose and face height are longer than
+  average, as measured with the ruler, but still too short.
+- **Exception – width:** the profile result is 6–8 mm wider. Hypothesis: the sideways crop shows cheek and
+  ear, which the network reads as a broad face.
 
 **Regions not visible in the input.**
 - *Frontal photo:* nose depth and chin projection (only seen head-on), the shape of the ears from the side,
